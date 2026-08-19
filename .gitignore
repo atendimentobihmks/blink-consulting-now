@@ -1,0 +1,19 @@
+﻿node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+*.local
+# scripts avulsos com potencial de segredo (migração, seed, correção pontual)
+scripts/*migrar*
+scripts/*credenci*
+scripts/*recriptografar*
+# saída de debug e teste manual — resposta crua de API traz token no corpo
+debug-*.txt
+*-result.txt
+test-*.js
+test-*.mjs
+*.token
